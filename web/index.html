@@ -49,7 +49,7 @@
         }
 
         .misterius {
-            color: var(--zeon-red);
+            color: black;
             font-family: monospace;
             display: inline-block;
             overflow: hidden;
@@ -57,12 +57,12 @@
             border-right: 3px solid var(--zeon-red);
             letter-spacing: 0;
             box-sizing: content-box; /* Kunci perbaikannya di sini */
-            animation: typing 10s steps(9, end) infinite, blink-caret 0.5s step-end infinite;
+            animation: typing 10s steps(18, end) infinite, blink-caret 0.5s step-end infinite;
         }
 
         @keyframes typing {
             0%, 10% { width: 0; }
-            30%, 80% { width: 9ch; } /* Kembali ke 9ch presisi */
+            30%, 80% { width: 18ch; } /* Kembali ke 9ch presisi */
             90%, 100% { width: 0; }
         }
 
@@ -137,9 +137,9 @@
             box-shadow: none;
         }
 
-        .btn-plus.efsf { background-color: var(--efsf-blue); color: white; border-color: var(--efsf-blue); }
-        .btn-plus.zeon { background-color: var(--zeon-red); color: white; border-color: var(--zeon-red); }
-        .btn-minus { background-color: var(--mech-grey); color: white; border-color: var(--mech-grey); }
+        .btn-plus.efsf { background-color: var(--hp-green); color: white; border-color: black; }
+        .btn-plus.zeon { background-color: var(--hp-green); color: white; border-color: black; }
+        .btn-minus { background-color: var(--zeon-red); color: white; border-color: black; }
 
         .btn-reset {
             background-color: transparent;
@@ -209,7 +209,7 @@
 </head>
 <body>
 
-    <h1>DOMENG BY <span class="misterius">MISTERIUS</span></h1>
+    <h1>$<span class="misterius">Pioneer Of Nothing</span>_</h1>
 
     <div class="container">
         <div class="tim efsf" id="timA">
@@ -235,7 +235,7 @@
         </div>
     </div>
 
-    <button class="btn-reset" onclick="resetSkor()">SYSTEM OVERRIDE (RESET)</button>
+    <button class="btn-reset" onclick="resetSkor()">Ulangi</button>
 
     <script>
         const emojiTimA = ["🤖", "😎", "👽", "🤠", "🥶", "🥸"];
@@ -292,17 +292,17 @@
                 comboA += poin;
                 totalCombo = comboA;
                 clearInterval(timerA_interval);
-                timeLeftA = 30;
+                timeLeftA = 90;
                 timerA_interval = setInterval(() => hitungMundurCombo('A'), 1000);
             } else {
                 comboB += poin;
                 totalCombo = comboB;
                 clearInterval(timerB_interval);
-                timeLeftB = 30;
+                timeLeftB = 90;
                 timerB_interval = setInterval(() => hitungMundurCombo('B'), 1000);
             }
 
-            perbaruiUICumbo(tim, totalCombo, 30);
+            perbaruiUICumbo(tim, totalCombo, 90);
         }
 
         function hitungMundurCombo(tim) {
